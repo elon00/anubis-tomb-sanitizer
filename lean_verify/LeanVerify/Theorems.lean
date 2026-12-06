@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms anubis_tomb_sanitizer_reentrancy_blocked
+#print axioms anubis_tomb_sanitizer_underpaid_rejected
+#print axioms anubis_tomb_sanitizer_zero_owner_rejected
+#print axioms anubis_tomb_sanitizer_mint_preserves_cap
+#print axioms anubis_tomb_sanitizer_mint_conserves_supply_diff
+end LeanVerify
